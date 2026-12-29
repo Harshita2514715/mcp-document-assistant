@@ -3,5 +3,7 @@ name = "mcp-document-assistant"
 version = "0.1.0"
 requires-python = ">=3.14"
 dependencies = [
+    "anthropic>=2.25.0",
     "mcp[cli]<2",
+    "python-dotenv>=1.2.4",
 ]
